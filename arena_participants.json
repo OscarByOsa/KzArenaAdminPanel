@@ -783,9 +783,31 @@
                 "text": "Победа и топ-3 команды по базовому опыту",
                 "points": 30,
                 "completed": true
+            },
+            {
+                "game": "CS2",
+                "tier": 1,
+                "text": "4 содействия за матч",
+                "points": 10,
+                "completed": false
+            },
+            {
+                "game": "CS2",
+                "tier": 2,
+                "text": "Победа и 12 убийств за матч",
+                "points": 20,
+                "completed": false
             }
         ],
-        "last_submit": 1795348921.1491253
+        "last_submit": 1795947909.1537461
+    },
+    {
+        "id": "35471a88-eee4-40da-a713-664363ad1182",
+        "name": "настя",
+        "pc_name": "Вручную",
+        "points": 0,
+        "missions": [],
+        "last_submit": 1795946958.5325978
     },
     {
         "id": "58235928-bdef-4e6e-8230-cfa48a9dd508",
@@ -888,13 +910,5 @@
             }
         ],
         "last_submit": 1794365909.0021422
-    },
-    {
-        "id": "35471a88-eee4-40da-a713-664363ad1182",
-        "name": "настя",
-        "pc_name": "Вручную",
-        "points": 0,
-        "missions": [],
-        "last_submit": 1795946958.5325978
     }
 ]
