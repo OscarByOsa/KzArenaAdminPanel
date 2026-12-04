@@ -848,7 +848,7 @@
         "id": "58235928-bdef-4e6e-8230-cfa48a9dd508",
         "name": "Никита",
         "pc_name": "DESKTOP-9FBQ2HS",
-        "points": 0,
+        "points": 30,
         "missions": [
             {
                 "game": "CS2",
@@ -890,7 +890,7 @@
                 "tier": 3,
                 "text": "GTA 6: набрать 5 звёзд розыска",
                 "points": 30,
-                "completed": false
+                "completed": true
             }
         ],
         "last_submit": 1796366264.6039243
