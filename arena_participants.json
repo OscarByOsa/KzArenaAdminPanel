@@ -845,36 +845,6 @@
         "last_submit": 1795946958.5325978
     },
     {
-        "id": "b0b1b01a-6d58-42fa-be1b-49ebd92c2dfa",
-        "name": "Никита",
-        "pc_name": "DESKTOP-9FBQ2HS",
-        "points": 150,
-        "missions": [
-            {
-                "game": "ИГРА 1 (50)",
-                "tier": 1,
-                "text": "Zombies (WaW): дожить до 5-й волны",
-                "points": 50,
-                "completed": true
-            },
-            {
-                "game": "ИГРА 2 (50)",
-                "tier": 2,
-                "text": "Counter-Strike (CSJS): раунд с серией 3+ убийств",
-                "points": 50,
-                "completed": true
-            },
-            {
-                "game": "КОНСОЛЬ (50)",
-                "tier": 3,
-                "text": "GTA 6: набрать 5 звёзд розыска",
-                "points": 50,
-                "completed": true
-            }
-        ],
-        "last_submit": 1796366308.3798935
-    },
-    {
         "id": "9c18bbfc-0f9c-4fab-ba77-fc5323dc3d05",
         "name": "Толясик",
         "pc_name": "PC10",
