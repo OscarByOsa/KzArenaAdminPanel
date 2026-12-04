@@ -847,7 +847,7 @@
     {
         "id": "58235928-bdef-4e6e-8230-cfa48a9dd508",
         "name": "Никита",
-        "pc_name": "PC13",
+        "pc_name": "DESKTOP-9FBQ2HS",
         "points": 0,
         "missions": [
             {
@@ -870,9 +870,30 @@
                 "text": "Победа и 18 убийств за матч",
                 "points": 30,
                 "completed": false
+            },
+            {
+                "game": "ИГРА 1 (50)",
+                "tier": 1,
+                "text": "Zombies (WaW): дожить до 5-й волны",
+                "points": 10,
+                "completed": false
+            },
+            {
+                "game": "ИГРА 2 (50)",
+                "tier": 2,
+                "text": "Counter-Strike (CSJS): раунд с серией 3+ убийств",
+                "points": 20,
+                "completed": false
+            },
+            {
+                "game": "КОНСОЛЬ (50)",
+                "tier": 3,
+                "text": "GTA 6: набрать 5 звёзд розыска",
+                "points": 30,
+                "completed": false
             }
         ],
-        "last_submit": 1795156390.4784164
+        "last_submit": 1796365972.4139605
     },
     {
         "id": "9c18bbfc-0f9c-4fab-ba77-fc5323dc3d05",
