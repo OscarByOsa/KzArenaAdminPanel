@@ -915,5 +915,35 @@
             }
         ],
         "last_submit": 1794365909.0021422
+    },
+    {
+        "id": "5a5bf51a-accd-4ec0-af99-d6a835307ad3",
+        "name": "Toxel",
+        "pc_name": "PC10",
+        "points": 0,
+        "missions": [
+            {
+                "game": "ИГРА 1 (50)",
+                "tier": 1,
+                "text": "NFS Underground 2 Revived: победить на сложности выше лёгкой",
+                "points": 50,
+                "completed": false
+            },
+            {
+                "game": "ИГРА 2 (50)",
+                "tier": 2,
+                "text": "GTA III: пройти 1 миссию",
+                "points": 50,
+                "completed": false
+            },
+            {
+                "game": "КОНСОЛЬ (50)",
+                "tier": 3,
+                "text": "GTA 6: миссия без смерти и ареста",
+                "points": 50,
+                "completed": false
+            }
+        ],
+        "last_submit": 1796633794.9825933
     }
 ]
