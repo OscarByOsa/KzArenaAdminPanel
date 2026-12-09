@@ -84,14 +84,14 @@
         "id": "5a5bf51a-accd-4ec0-af99-d6a835307ad3",
         "name": "Toxel",
         "pc_name": "PC10",
-        "points": 0,
+        "points": 50,
         "missions": [
             {
                 "game": "ИГРА 1 (50)",
                 "tier": 1,
                 "text": "NFS Underground 2 Revived: победить на сложности выше лёгкой",
                 "points": 50,
-                "completed": false
+                "completed": true
             },
             {
                 "game": "ИГРА 2 (50)",
